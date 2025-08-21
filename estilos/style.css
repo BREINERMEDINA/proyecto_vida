@@ -27,9 +27,12 @@ nav li {
       color: white;
     }
 .imagenmenu {
-      width: 100%;
-      height: auto;
+    width: 100%;
+    height: auto;
     }
+.center{
+    text-align: center;
+}
 .titulomenu{
     color: white;
     font-size: 24px;
