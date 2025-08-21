@@ -69,3 +69,6 @@ footer{
       text-decoration: none;
       color: white;
 }
+.img3 {
+    display: flex;
+}
