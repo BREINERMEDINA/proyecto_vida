@@ -71,4 +71,6 @@ footer{
 }
 .img3 {
     display: flex;
+    height: auto;
+    width: auto;
 }
